@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lato", sans-serif;
+}
+.app{
+    width: 100%; 
+    height: 100vh;
+    background:linear-gradient(45deg,rgb(194, 55, 236),rgb(228, 92, 176));  
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+#head-name{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 20px;
+}
+#head-name span{
+    color:rgb(157, 220, 236);
+    margin-left: 10px;
+}
+textarea{
+    width: 50vw;
+    height: 30vh;
+    margin: 15px 15px;
+    padding: 10px;
+    border:none;
+    box-shadow: 0 0 6px rgb(139, 4, 139);
+    outline: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg,rgb(230, 193, 241) ,rgb(245, 162, 210) ,rgba(208, 173, 240, 0.568));
+    font-size: 18px;
+    font-family:"Lato", sans-serif ;
+    color: white;
+
+}
+textarea::placeholder{
+    font-size: 18px;
+    color:white;
+    font-weight: bold;
+}
+.list-btn{
+    width: 50vw;
+    margin: 15px 15px;
+    display: flex;
+}
+.list-btn select{
+    width: 85%;
+    height: 40px;
+    padding: 10px;
+    border:none;
+    box-shadow: 0 0 6px rgb(139, 4, 139);
+    outline: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg,rgb(223, 172, 238) ,rgb(240, 169, 211) ,rgba(195, 155, 233, 0.568));
+    margin-right: 15px;
+}
+.list-btn button{
+    padding: 10px 15px;
+    background-color: rgb(157, 220, 236);
+    color: black;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+    cursor:pointer;
+    box-shadow: 0 0 6px rgb(178, 224, 178);
+}
